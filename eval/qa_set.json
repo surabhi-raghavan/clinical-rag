@@ -1,0 +1,8 @@
+[
+  {"question": "What does CTCAE grade 3 mean?", "expected_source": "ctcae_grading.md"},
+  {"question": "What temperature counts as neutropenic fever?", "expected_source": "neutropenic_fever.md"},
+  {"question": "When is nausea after chemo considered delayed?", "expected_source": "nausea_management.md"},
+  {"question": "What helps with cancer-related fatigue?", "expected_source": "fatigue_management.md"},
+  {"question": "What is PRO-CTCAE?", "expected_source": "ctcae_grading.md"},
+  {"question": "When is the neutrophil nadir period?", "expected_source": "neutropenic_fever.md"}
+]
