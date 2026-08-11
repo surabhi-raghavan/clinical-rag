@@ -45,13 +45,3 @@ curl -X POST localhost:8000/query -H 'Content-Type: application/json' \
 ```bash
 docker build -t clinical-rag . && docker run -p 8000:8000 clinical-rag
 ```
-
-## Your TODO list before interviews
-
-- [ ] Run everything above; whiteboard the six-node graph from memory
-- [ ] Enable Bedrock and compare real generation vs the offline stub
-- [ ] Expand the corpus with public patient-education pages, grow eval/qa_set.json,
-      and record how hit-rate moves as you tune chunk_size, overlap, k, alpha
-- [ ] Push to GitHub so the CI badge is real
-- [ ] Stretch: FAISS index for larger corpora, OpenTelemetry tracing per graph node,
-      deploy the container to ECS/App Runner
