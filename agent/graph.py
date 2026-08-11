@@ -44,7 +44,7 @@ class AgentState(TypedDict, total=False):
 class BedrockLLM:
     """Claude via Bedrock. TODO(you): enable model access in the Bedrock console."""
 
-    def __init__(self, model_id: str = "anthropic.claude-3-5-haiku-20241022-v1:0", region: str = "us-east-1"):
+    def __init__(self, model_id: str = "us.anthropic.claude-haiku-4-5-20251001-v1:0", region: str = "us-east-1"):
         import boto3
 
         self.client = boto3.client("bedrock-runtime", region_name=region)
