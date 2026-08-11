@@ -1,1 +1,22 @@
-.venv
+# virtual environment
+venv/
+.venv/
+
+# python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# test & tooling caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# environment / secrets — never commit AWS credentials
+.env
+*.pem
+
+# editor / OS noise
+.vscode/
+.idea/
+.DS_Store
